@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detail Kegiatan | PASKIBRA01</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+    :root {
+        --primary-red: #c40000;
+        --primary-white: #ffffff;
+        --primary-black: #1a1a1a;
+        --text-dark: #333;
+        --text-light: #777;
+        --light-gray: #e8e8e8;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: var(--primary-white);
+        color: var(--text-dark);
+        line-height: 1.8;
+    }
+
+    /* ====== HEADER ====== */
+    header {
+        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                    url('assets/LKBB.jpg') center/cover no-repeat;
+        height: 60vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: var(--primary-white);
+        position: relative;
+    }
+
+    header::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 80px;
+        background: linear-gradient(to top, var(--primary-white), transparent);
+    }
+
+    header h1 {
+        font-family: 'Playfair Display', serif;
+        font-size: 3rem;
+        z-index: 1;
+    }
+
+    /* ====== DETAIL SECTION ====== */
+    .detail-section {
+        max-width: 1000px;
+        margin: -60px auto 80px auto;
+        background: var(--primary-white);
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        animation: fadeIn 1s ease;
+    }
+
+    .detail-section img {
+        width: 100%;
+        height: 420px;
+        object-fit: cover;
+    }
+
+    .detail-content {
+        padding: 40px 50px;
+    }
+
+    .detail-content h2 {
+        color: var(--primary-black);
+        font-family: 'Playfair Display', serif;
+        font-size: 2rem;
+        margin-bottom: 15px;
+    }
+
+    .meta-info {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        color: var(--text-light);
+        font-size: 0.95rem;
+        margin-bottom: 25px;
+    }
+
+    .meta-info i {
+        color: var(--primary-red);
+        margin-right: 6px;
+    }
+
+    .detail-content p {
+        margin-bottom: 20px;
+        text-align: justify;
+        color: var(--text-dark);
+    }
+
+    .highlight {
+        border-left: 4px solid var(--primary-red);
+        padding-left: 15px;
+        color: var(--text-light);
+        font-style: italic;
+        margin: 25px 0;
+    }
+
+    /* ====== BACK BUTTON ====== */
+    .back-btn {
+        display: inline-block;
+        background: var(--primary-red);
+        color: var(--primary-white);
+        text-decoration: none;
+        padding: 12px 25px;
+        border-radius: 6px;
+        font-weight: 600;
+        transition: 0.3s ease;
+    }
+
+    .back-btn:hover {
+        background: #900;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(192, 0, 0, 0.3);
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+        background: var(--primary-black);
+        color: var(--primary-white);
+        text-align: center;
+        padding: 30px 20px;
+        font-size: 0.9rem;
+    }
+
+    /* ====== ANIMATION ====== */
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ====== RESPONSIVE ====== */
+    @media (max-width: 768px) {
+        header h1 {
+            font-size: 2.3rem;
+        }
+
+        .detail-content {
+            padding: 25px;
+        }
+
+        .detail-section img {
+            height: 250px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+    <!-- ====== HEADER ====== -->
+    <header>
+        <h1>Latihan Ketangkasan Baris-Berbaris</h1>
+    </header>
+
+    <!-- ====== DETAIL CONTENT ====== -->
+    <section class="detail-section">
+        <img src="assets/LKBB.jpg" alt="Latihan Ketangkasan Baris-Berbaris">
+        <div class="detail-content">
+            <h2>Latihan Ketangkasan Baris-Berbaris</h2>
+
+            <div class="meta-info">
+                <span><i class="fa-solid fa-calendar"></i> Setiap Hari Jumat</span>
+                <span><i class="fa-solid fa-location-dot"></i> Lapangan SMAN 1 Maros</span>
+            </div>
+
+            <p>
+                LKBB (Latihan Ketangkasan Baris-Berbaris) merupakan salah satu program kerja rutin
+                <strong>PASKIBRA01 SMA Negeri 1 Maros</strong> yang bertujuan untuk meningkatkan keterampilan, ketangkasan,
+                dan kedisiplinan anggota dalam melakukan gerakan baris-berbaris dengan teknik yang benar.
+            </p>
+
+            <p>
+                Kegiatan ini merupakan sesi pelatihan internal yang membentuk karakter anggota agar
+                mampu bekerja dalam tim, menghormati komando, dan menjaga kekompakan dalam setiap formasi.
+            </p>
+
+            <div class="highlight">
+                “Setiap hentakan kaki mencerminkan semangat, disiplin, dan loyalitas seorang anggota PASKIBRA01.”
+            </div>
+
+            <p>
+                Dalam setiap sesi latihan, anggota dibimbing oleh pelatih dan senior berpengalaman untuk memperkuat dasar-dasar
+                gerakan PBB, hingga latihan kekompakan kelompok. Melalui LKBB, diharapkan seluruh anggota
+                mampu menunjukkan sikap disiplin, tangguh, serta siap tampil dalam setiap kegiatan sekolah maupun upacara resmi.
+            </p>
+
+            <a href="deepseek_html_20251006_3771eb.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Kembali ke Program</a>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer>
+        &copy; 2025 PASKIBRA01. Dibuat dengan ❤️ oleh PUBLIKASI DAN LAYANAN INFORMASI PASKIBRA01 SMAN 1 Maros.
+    </footer>
+
+</body>
+</html>

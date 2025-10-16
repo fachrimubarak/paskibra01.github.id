@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PASKIBRA01 - Pasukan Pengibar Bendera SMAN 1 Maros</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-red: #c00;
+            --primary-white: #fff;
+            --primary-black: #1a1a1a;
+            --primary-gray: #f5f5f5;
+            --accent-gold: #d4af37;
+            --dark-red: #900;
+            --light-gray: #e8e8e8;
+            --text-dark: #333;
+            --text-light: #777;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.7;
+            background-color: var(--primary-white);
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .section-padding {
+            padding: 100px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary-black);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background: var(--primary-red);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .section-title p {
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            text-align: center;
+            cursor: pointer;
+        }
+        
+        .btn-primary {
+            background: var(--primary-red);
+            color: var(--primary-white);
+            border: 2px solid var(--primary-red);
+        }
+        
+        .btn-primary:hover {
+            background: var(--dark-red);
+            border-color: var(--dark-red);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(192, 0, 0, 0.2);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            color: var(--primary-red);
+            border: 2px solid var(--primary-red);
+        }
+        
+        .btn-outline:hover {
+            background: var(--primary-red);
+            color: var(--primary-white);
+            transform: translateY(-3px);
+        }
+        
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+            url(assets/WhatsApp\ Image\ 2025-10-08\ at\ 13.35.34.jpeg);
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--primary-white);
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 5%;
+            background: rgba(26, 26, 26, 0.9);
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        nav.scrolled {
+            padding: 15px 5%;
+            background: rgba(26, 26, 26, 0.95);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .logo{
+            display: flex;
+            align-items:center;
+            gap: 10px;
+        }
+        .logo-icon img{
+            width: 40px;
+            height: 4px;
+            object-fit: contain;
+        }
+        .logo-text {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-white);
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 40px;
+        }
+        
+        .nav-links a {
+            color: var(--primary-white);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: var(--accent-gold);
+            bottom: -5px;
+            left: 0;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            color: var(--accent-gold);
+        }
+        
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+        
+        .hero {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin-bottom: 40px;
+            color: var(--light-gray);
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+        }
+        
+        /* About Section */
+        .about {
+            background: var(--primary-gray);
+        }
+        
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-text h3 {
+            font-size: 2rem;
+            color: var(--primary-black);
+            margin-bottom: 20px;
+        }
+        
+        .about-text p {
+            margin-bottom: 20px;
+            color: var(--text-light);
+        }
+        
+        .about-stats {
+            display: flex;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .stat {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-red);
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 1rem;
+            color: var(--text-light);
+        }
+        
+        .about-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        /* Programs Section */
+        .programs {
+            background: var(--primary-white);
+        }
+        
+        .program-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .program-card {
+            background: var(--primary-white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+        
+        .program-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .program-image {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .program-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .program-card:hover .program-image img {
+            transform: scale(1.1);
+        }
+        
+        .program-content {
+            padding: 25px;
+        }
+        
+        .program-content h3 {
+            font-size: 1.5rem;
+            color: var(--primary-black);
+            margin-bottom: 15px;
+        }
+        
+        .program-content p {
+            color: var(--text-light);
+            margin-bottom: 20px;
+        }
+        
+        .program-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid var(--light-gray);
+        }
+        
+        .program-date {
+            color: var(--primary-red);
+            font-weight: 600;
+        }
+        
+        /* Gallery Section */
+        .gallery {
+            background: var(--primary-gray);
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        
+        .gallery-item {
+            border-radius: 8px;
+            overflow: hidden;
+            height: 250px;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+            padding: 20px;
+            color: var(--primary-white);
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+        
+        /* Testimonials Section */
+        .testimonials {
+            background: var(--primary-white);
+        }
+        
+        .testimonial-slider {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        .testimonial-item {
+            background: var(--primary-white);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            margin: 0 20px;
+        }
+        
+        .testimonial-text {
+            font-size: 1.1rem;
+            font-style: italic;
+            margin-bottom: 30px;
+            color: var(--text-dark);
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .author-image {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 15px;
+        }
+        
+        .author-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .author-info h4 {
+            margin-bottom: 5px;
+            font-size: 1.2rem;
+        }
+        
+        .author-info p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+        
+        /* Contact Section */
+        .contact {
+            background: var(--primary-gray);
+        }
+        
+        .contact-content {
+            display: flex;
+            gap: 60px;
+        }
+        
+        .contact-info {
+            flex: 1;
+        }
+        
+        .contact-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--primary-black);
+        }
+        
+        .contact-details {
+            margin-top: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+        }
+        
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-red);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-white);
+            font-size: 1.2rem;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+        
+        .contact-text h4 {
+            margin-bottom: 5px;
+            font-size: 1.2rem;
+        }
+        
+        .contact-text p {
+            color: var(--text-light);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background: var(--primary-black);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-white);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .social-link:hover {
+            background: var(--primary-red);
+            transform: translateY(-5px);
+        }
+        
+        .contact-form {
+            flex: 1;
+            background: var(--primary-white);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid var(--light-gray);
+            border-radius: 4px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .form-control:focus {
+            border-color: var(--primary-red);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(192, 0, 0, 0.1);
+        }
+        
+        textarea.form-control {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--primary-black);
+            color: var(--primary-white);
+            padding: 70px 0 20px;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        
+        .footer-column {
+            flex: 1;
+            min-width: 250px;
+        }
+        
+        .footer-column h3 {
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            color: var(--primary-white);
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 2px;
+            background: var(--accent-gold);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: #aaa;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent-gold);
+            padding-left: 5px;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        .contact-form {
+  display: none;
+}
+
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav id="navbar">
+            <div class="logo">
+                 <img src="assets/LOGO PASKIBRA01.PNG" width="40px" height="40px" alt="Logo Paskibra01">
+                <div class="logo-text">PASKIBRA<span>01</span></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#programs">Program</a></li>
+                <li><a href="#gallery">Galeri</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+        
+        <div class="hero" id="home">
+            <h1 class="fade-in">Sekali Berkibar, Berkibar Selamanya</h1>
+            <p class="fade-in">Menjadi garda terdepan dalam menumbuhkan semangat nasionalisme dan kedisiplinan generasi muda Indonesia melalui pendidikan baris berbaris dan pengibaran bendera.</p>
+            <div class="hero-buttons fade-in">
+                <a href="#programs" class="btn btn-primary">Lihat Kegiatan</a>
+                <a href="#contact" class="btn btn-outline">Gabung Bersama Kami</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>SEJARAH PASKIBRA01</h2>
+                <p style="text-align: justify;">    Paskibra01 SMA Negeri 1 Maros terbentuk dari seluruh Purna Paskibraka baik Tingkat
+                    Kabupaten maupun Tingkat Provinsi dan yang membentuk Paskibra01 pertama kali yaitu Achmad
+                    Hidayat dan Pembina Pertama Ibu Sri Sulastri ,S.Pd karena pelaksana paskibra sekolah
+                    pertama dari SMA Bantimurung dan paskibra sekolah SMA Negeri 1 Maros adalah pelaksana
+                    kedua di maros. Awal terbentuknya Paskibra01 ini tidak ada yang namanya “PENDIKSARAN”
+                    karena sudah melalui latihan pendidikan dasar pada saat pengibaran bendera. Setelah itu dibukalah
+                    pendaftaran bagi siswa yang ingin mendaftar menjadi paskibra sekolah. Pendaftaran tersebut
+                    terbuka untuk mereka semua baik yang tergabung dalam purna Paskibra maupun yang tidak
+                    tergabung dalam purna Paskibra. Siswa kelas X dan XI yang mendaftar dinyatakan terdaftar secara
+                    resmi apabila telah melalui pendiksaran yang dilaksanakan oleh pengurus PASKIBRA 01 yang
+                    sebelumnya telah mengikuti pendiksaran.
+                    Pada angkatan pertama tepatnya periode kepengurusan 2002-2003 ada hal yang
+                    membanggakan untuk Paskibra01 sendiri dan di undang untuk mengikuti studi banding Dari
+                    SMAN 5 Makassar.</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Membangun Generasi Muda Berkarakter dan Berintegritas</h3>
+                    <p>PASKIBRA01 adalah organisasi ekstrakurikuler yang fokus pada pembinaan disiplin, nasionalisme, dan keterampilan baris-berbaris. Kami bertugas mengibarkan dan menurunkan Bendera Merah Putih dalam upacara peringatan Hari Kemerdekaan Republik Indonesia.</p>
+                    <p>Selain itu, kami juga aktif dalam berbagai kegiatan kepemudaan, pelatihan kepemimpinan, dan pengembangan karakter. Anggota PASKIBRA01 dilatih untuk memiliki sikap disiplin, tanggung jawab, kerja sama tim, dan cinta tanah air.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">196+</span>
+                            <span class="stat-label">Anggota Aktif</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">7+</span>
+                            <span class="stat-label">Kegiatan Tahunan</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">2002</span>
+                            <span class="stat-label">Tahun Berdiri</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="assets/FOTO BERSAMA.jpg" alt="Anggota PASKIBRA01">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Program & Kegiatan</h2>
+                <p>Berbagai kegiatan yang membentuk karakter dan meningkatkan kemampuan anggota</p>
+            </div>
+            <div class="program-grid">
+                <div class="program-card">
+                    <div class="program-image">
+                        <img src="assets/LKBB.jpg">
+                    </div>
+                    <div class="program-content">
+                        <h3>LKBB</h3>
+                        <p>Latihan Keterampilan Baris-Berbaris dilaksanakan secara rutin untuk melatih keterampilan dasar baris-berbaris, memperkuat kekompakan tim, serta menanamkan kedisiplinan di setiap gerakan.
+                            Melalui latihan ini, anggota PASKIBRA01 belajar arti kebersamaan, ketepatan, dan rasa hormat terhadap komando — menjadikannya wadah pembentukan karakter yang tegas, tangguh, dan penuh semangat juang.</p>
+                        <div class="program-meta">
+                            <span class="program-date">Setiap Hari Jum'at</span>
+                            <a href="detail02.html" class="btn btn-primary">Detail</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="program-card">
+                    <div class="program-image">
+                        <img src="assets/LATIHAN UPACARA BENDERA.jpg" alt="Latihan Tata Upacara Sekolah">
+                    </div>
+                    <div class="program-content">
+                        <h3>LTUS</h3>
+                        <p>LTUS (Latihan Tata Upacara Sekolah) merupakan kegiatan rutin PASKIBRA01, bertujuan melatih siswa SMAN 1 Maros dan anggota PASKIBRA01 dalam melaksanakan pengibaran serta penurunan Bendera Merah Putih dengan tertib dan penuh kehormatan.
+                            Melalui kegiatan ini, anggota dibina untuk memahami tata cara upacara yang benar, memperkuat kedisiplinan, serta menumbuhkan rasa tanggung jawab dan nasionalisme dalam setiap pelaksanaan upacara bendera.</p>
+                        <div class="program-meta">
+                            <span class="program-date">Sabtu-Minggu</span>
+                            <a href="detail01.html" class="btn btn-primary">Detail</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="program-card">
+                    <div class="program-image">
+                        <img src="assets/BAKTI SOSIAL.jpg" alt="Kegiatan Sosial">
+                    </div>
+                    <div class="program-content">
+                        <h3>Bakti Sosial</h3>
+                        <p>Bakti Sosial merupakan bentuk nyata kepedulian PASKIBRA01 terhadap sesama. Melalui kegiatan ini, anggota memberikan bantuan kepada Panti Asuhan Al-Iman sebagai wujud solidaritas dan rasa kemanusiaan. Kegiatan ini tidak hanya mempererat tali persaudaraan, tetapi juga menanamkan nilai empati, gotong royong, dan semangat berbagi bagi seluruh anggota.</p>
+                        <div class="program-meta">
+                            <span class="program-date">Bulan Puasa</span>
+                            <a href="detail.html" class="btn btn-primary">Detail</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Galeri Kegiatan</h2>
+                <p>Dokumentasi momen-momen berharga dari berbagai kegiatan PASKIBRA01</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="assets/WhatsApp Image 2025-10-08 at 13.39.18.jpeg" alt="Latihan PASKIBRA">
+                    <div class="gallery-overlay">
+                        <h4>Latihan Rutin</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/IMG_0333.jpeg"Upacara Bendera">
+                    <div class="gallery-overlay">
+                        <h4>Upacara Bendera</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/BUKA PUASA BERSAMA.jpg" alt="Kegiatan Sosial">
+                    <div class="gallery-overlay">
+                        <h4>Buka Puasa Bersama</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/LONGMARCH.jpg" alt="Anggota PASKIBRA">
+                    <div class="gallery-overlay">
+                        <h4>LONGMARCH</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/WhatsApp Image 2025-10-08 at 13.35.34.jpeg" alt="Pusdiklat Lanjutan">
+                    <div class="gallery-overlay">
+                        <h4>Pusdiklat Lanjutan</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/WhatsApp Image 2025-10-08 at 13.45.49.jpeg" alt="Kegiatan Outdoor">
+                    <div class="gallery-overlay">
+                        <h4>Lomba Selaras</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Kontak Kami</h2>
+                <p>Hubungi kami untuk informasi lebih lanjut atau bergabung dengan PASKIBRA01</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Informasi Kontak</h3>
+                    <p>Jika Anda tertarik untuk bergabung dengan PASKIBRA01 atau ingin mengetahui lebih lanjut tentang kegiatan kami, jangan ragu untuk menghubungi kami.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Alamat</h4>
+                                <p>Jl. Mangga NO.1. Kabupaten Maros. Sulawesi Selatan</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-tiktok"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Tiktok</h4>
+                                <p>paskibrasmansa1maros</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Istagram</h4>
+                                <p>@paskibra01_</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/paskibra01_?igsh=MTdvMDM3bzFuNGxxbQ==" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="file:///D:/FACHRI/PASKIBRA01/deepseek_html_20251006_3771eb.html" class="social-link">
+                            <i class="fab fa-envelope"></i>
+                        </a>
+                        <a href="https://youtube.com/@paskibrasman1maros?si=18jhuJGeUSWnKQna" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@paskibrasman1maros?_t=ZS-90QYB1dablg&_r=1" class="social-link">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subjek</label>
+                            <input type="text" id="subject" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan</label>
+                            <textarea id="message" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>PASKIBRA01</h3>
+                    <p>Organisasi yang membentuk karakter disiplin, tanggung jawab, dan nasionalisme generasi muda Indonesia melalui pendidikan baris berbaris dan pengibaran bendera pusaka.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Menu Cepat</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#about">Tentang Kami</a></li>
+                        <li><a href="#programs">Program & Kegiatan</a></li>
+                        <li><a href="#gallery">Galeri</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Program Unggulan</h3>
+                    <ul class="footer-links">
+                        <li><a href="detail02.html">Latihan Baris Berbaris</a></li>
+                        <li><a href="detail01.html">Pengibaran Bendera</a></li>
+                        <li><a href="detail.html">Kegiatan Sosial</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024-2025 PASKIBRA01. Semua Hak Dilindungi. | Dibuat dengan ❤️ untuk Indonesia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Fade in animation on scroll
+        const fadeElements = document.querySelectorAll('.fade-in');
+        
+        const fadeInOnScroll = function() {
+            fadeElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.style.opacity = "1";
+                    element.style.transform = "translateY(0)";
+                }
+            });
+        };
+        
+        window.addEventListener('scroll', fadeInOnScroll);
+        // Initial check in case elements are already in view
+        fadeInOnScroll();
+    </script>
+</body>
+</html>

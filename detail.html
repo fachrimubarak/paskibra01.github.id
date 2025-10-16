@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detail Kegiatan | PASKIBRA01</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+    :root {
+        --primary-red: #c40000;
+        --primary-white: #ffffff;
+        --primary-black: #1a1a1a;
+        --text-dark: #333;
+        --text-light: #777;
+        --light-gray: #e8e8e8;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: var(--primary-white);
+        color: var(--text-dark);
+        line-height: 1.8;
+    }
+
+    /* ====== HEADER ====== */
+    header {
+        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                    url('assets/BAKTI SOSIAL.jpg') center/cover no-repeat;
+        height: 60vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: var(--primary-white);
+        position: relative;
+    }
+
+    header::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 80px;
+        background: linear-gradient(to top, var(--primary-white), transparent);
+    }
+
+    header h1 {
+        font-family: 'Playfair Display', serif;
+        font-size: 3rem;
+        z-index: 1;
+    }
+
+    /* ====== DETAIL SECTION ====== */
+    .detail-section {
+        max-width: 1000px;
+        margin: -60px auto 80px auto;
+        background: var(--primary-white);
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        animation: fadeIn 1s ease;
+    }
+
+    .detail-section img {
+        width: 100%;
+        height: 420px;
+        object-fit: cover;
+    }
+
+    .detail-content {
+        padding: 40px 50px;
+    }
+
+    .detail-content h2 {
+        color: var(--primary-black);
+        font-family: 'Playfair Display', serif;
+        font-size: 2rem;
+        margin-bottom: 15px;
+    }
+
+    .meta-info {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        color: var(--text-light);
+        font-size: 0.95rem;
+        margin-bottom: 25px;
+    }
+
+    .meta-info i {
+        color: var(--primary-red);
+        margin-right: 6px;
+    }
+
+    .detail-content p {
+        margin-bottom: 20px;
+        text-align: justify;
+        color: var(--text-dark);
+    }
+
+    .highlight {
+        border-left: 4px solid var(--primary-red);
+        padding-left: 15px;
+        color: var(--text-light);
+        font-style: italic;
+        margin: 25px 0;
+    }
+
+    /* ====== BACK BUTTON ====== */
+    .back-btn {
+        display: inline-block;
+        background: var(--primary-red);
+        color: var(--primary-white);
+        text-decoration: none;
+        padding: 12px 25px;
+        border-radius: 6px;
+        font-weight: 600;
+        transition: 0.3s ease;
+    }
+
+    .back-btn:hover {
+        background: #900;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(192, 0, 0, 0.3);
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+        background: var(--primary-black);
+        color: var(--primary-white);
+        text-align: center;
+        padding: 30px 20px;
+        font-size: 0.9rem;
+    }
+
+    /* ====== ANIMATION ====== */
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ====== RESPONSIVE ====== */
+    @media (max-width: 768px) {
+        header h1 {
+            font-size: 2.3rem;
+        }
+
+        .detail-content {
+            padding: 25px;
+        }
+
+        .detail-section img {
+            height: 250px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+    <!-- ====== HEADER ====== -->
+    <header>
+        <h1>Bakti Sosial PASKIBRA01</h1>
+    </header>
+
+    <!-- ====== DETAIL CONTENT ====== -->
+    <section class="detail-section">
+        <img src="assets/BAKTI SOSIAL.jpg" alt="Bakti Sosial PASKIBRA01">
+        <div class="detail-content">
+            <h2>Bakti Sosial di Panti Asuhan Al-Iman</h2>
+
+            <div class="meta-info">
+                <span><i class="fa-solid fa-calendar"></i> Bulan Puasa, 2025</span>
+                <span><i class="fa-solid fa-location-dot"></i> Panti Asuhan Al-Iman, Maros</span>
+            </div>
+
+            <p>
+                Kegiatan Bakti Sosial ini merupakan bentuk nyata kepedulian anggota 
+                <strong>PASKIBRA01 SMA Negeri 1 Maros</strong> terhadap masyarakat sekitar. 
+                Dalam kegiatan ini, para anggota memberikan bantuan berupa kebutuhan pokok, perlengkapan sekolah,
+                serta donasi untuk anak-anak di Panti Asuhan Al-Iman.
+            </p>
+
+            <p>
+                Lebih dari sekadar kegiatan berbagi, Bakti Sosial juga menjadi sarana bagi anggota PASKIBRA01
+                untuk menumbuhkan rasa empati, solidaritas, dan tanggung jawab sosial. 
+                Anggota tidak hanya berkontribusi dalam bentuk materi, tetapi juga menghadirkan semangat,
+                motivasi, dan dukungan moral bagi mereka yang membutuhkan.
+            </p>
+
+            <div class="highlight">
+                “Kami tidak hanya mengibarkan bendera di lapangan, tetapi juga semangat kepedulian di hati masyarakat.”
+            </div>
+
+            <p>
+                Kegiatan ini diakhiri dengan sesi doa bersama dan refleksi nilai-nilai kemanusiaan, 
+                di mana seluruh peserta diingatkan akan pentingnya berbagi dan membantu sesama tanpa pamrih.
+            </p>
+
+            <a href="deepseek_html_20251006_3771eb.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Kembali ke Program</a>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer>
+        &copy; 2025 PASKIBRA01. Dibuat dengan ❤️ oleh Tim Web Developer SMAN 1 Maros.
+    </footer>
+
+</body>
+</html>
